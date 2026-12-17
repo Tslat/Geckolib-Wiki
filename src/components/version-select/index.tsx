@@ -9,6 +9,7 @@ type Version = {
 
 // Master version list
 const Versions: Version[] = [
+    {mcVersion: "26.4", modVersion: "5_6"},
     {mcVersion: "26.3", modVersion: "5"},
     {mcVersion: "26.2", modVersion: "5"},
     {mcVersion: "26.1.2", modVersion: "5"},

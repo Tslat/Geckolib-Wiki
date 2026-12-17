@@ -46,3 +46,8 @@ public class ExampleReplacedEntityRenderer<R extends CreeperRenderState & GeoRen
     }
 }
 ```
+
+## Registering the Renderer
+```java
+GeckoLibReplacedRenderers.replaceEntityRenderer(BuiltInRegistries.ENTITY_TYPE.getKey(EntityTypes.EXAMPLE), ExampleReplacedEntityRenderer::new);
+```

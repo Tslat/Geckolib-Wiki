@@ -77,6 +77,15 @@ target entity's normal renderer and use those values instead.
 
 ## Registering the renderer
 Once you have created your renderer class, you then need to register it.
+GeckoLib uses a built-in registry for dynamically replacing entity renderers at runtime.
+
+To use this, you register your renderer to the `GeckoLibReplacedRenderers` registry:
+
+```java
+GeckoLibReplacedRenderers.replaceEntityRenderer(BuiltInRegistries.ENTITY_TYPE.getKey(EntityTypes.EXAMPLE), ExampleReplacedEntityRenderer::new);
+```
+
+You call this in the same place you would normally register your entity renderers.
 This differs depending on the modloader you are using.
 
 Select your loader below for a link to that loader's documentation for registering entity renderers.

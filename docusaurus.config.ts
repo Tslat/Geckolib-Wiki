@@ -42,9 +42,15 @@ const config: Config = {
           lastVersion: 'current',
           versions: {
             current: {
+              label: "GeckoLib5.6+",
+              path: "geckolib5_6",
+              badge: true,
+            },
+            geckolib5: {
               label: "GeckoLib5",
               path: "geckolib5",
               badge: true,
+              banner: "none"
             },
             geckolib4: {
               label: "GeckoLib4",
